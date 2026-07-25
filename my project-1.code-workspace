@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../fontawesome-free-6.7.2-web"
+		},
+		{
+			"path": "../webfonts"
+		}
+	],
+	"settings": {}
+}
